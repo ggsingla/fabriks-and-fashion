@@ -1,33 +1,23 @@
 const people = [
   {
-    name: 'Irma Norton',
-    role: 'Founder & CEO',
-    imageUrl:
-      'https://cdn.tailkit.com/media/placeholders/avatar-iFgRcqHznqg-600x800.jpg',
+    name: 'Stefan Laurent',
+    role: 'The Chair/Mentor',
+    imageUrl: '/team/stefan.jpg',
   },
   {
-    name: 'Alejandro Lee',
-    role: 'Product Design',
-    imageUrl:
-      'https://cdn.tailkit.com/media/placeholders/avatar-sibVwORYqs0-600x600.jpg',
+    name: 'Joshef Wellington',
+    role: 'The Visionary/Chief Strategist',
+    imageUrl: '/team/joshef.jpg',
   },
   {
-    name: 'John Smith',
-    role: 'Web Designer',
-    imageUrl:
-      'https://cdn.tailkit.com/media/placeholders/avatar-d2MSDujJl2g-600x600.jpg',
+    name: 'Laura Montgomery',
+    role: 'The Dreamer/Chief Creator',
+    imageUrl: '/team/laura.jpg',
   },
   {
-    name: 'Alex Saunders',
-    role: 'Marketing',
-    imageUrl:
-      'https://cdn.tailkit.com/media/placeholders/avatar-ZGa9d1a_4tA-600x600.jpg',
-  },
-  {
-    name: 'Belle',
-    role: 'Mascot',
-    imageUrl:
-      'https://cdn.tailkit.com/media/placeholders/avatar-Mv9hjnEUHR4-600x600.jpg',
+    name: 'Hannah Sinclair',
+    role: 'The Thinker/Brand Strategist',
+    imageUrl: '/team/hannah.jpg',
   },
 ]
 
@@ -49,7 +39,7 @@ export default function Team() {
         {/* END Heading */}
 
         {/* Team */}
-        <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8'>
+        <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8'>
           {people.map((person, index) => (
             <div key={index} className='relative group overflow-hidden'>
               <div className='aspect-w-1 aspect-h-1'>
