@@ -7,20 +7,10 @@ export default function AboutUs() {
             <h2 className='text-3xl text-black font-medium md:text-4xl mb-4'>
               About <br /> Fabriks & Fashion
             </h2>
-            {/* <h3 className='text-lg md:leading-relaxed lg:w-1/2 text-gray-600'>
-              We offer a wide range of services to help you achieve your goals.
-            </h3> */}
           </div>
 
           <p className='max-w-5xl text-base md:text-xl font-serif leading-loose'>
-            At Fabriks & Fashion, we are dedicated to manufacturing designer wear
-            that surpasses expectations. With an unwavering commitment to
-            quality and an eye for detail, we offer bespoke stitching and
-            garment finishing services that redefine luxury. Serving
-            international and Indian clients, we are your one-stop solution for
-            garment sampling, production, garment planning, and moodboards. Our
-            expertise allows us to cater to your unique requirements, with the
-            ability to handle orders as little as 10 per design.
+            Fabriks & Fashion represents the pinnacle of personalized fashion design, where each creation tells a unique story. As a distinguished fashion house, we specialize in creating unique, ethically crafted pieces that celebrate individuality. Our approach combines traditional artistry with contemporary design, resulting in timeless pieces that speak to the discerning client. Each creation is a testament to our dedication to quality, sustainability, and the art of personal expression through fashion.
           </p>
         </div>
       </>

@@ -18,7 +18,7 @@ export default function LogoBar() {
                 <Image
                   height={200}
                   width={500}
-                  src='/company/fabriks-and-fashion-logo.png'
+                  src='/company/logo.svg'
                   alt='Fabriks & Fashion logo'
                   className='inline-block h-36 md:h-44 object-contain'
                 />
