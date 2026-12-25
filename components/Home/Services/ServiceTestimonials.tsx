@@ -2,30 +2,30 @@ const testimonials = [
   {
     id: 1,
     quote:
-      "I've had the pleasure of partnering with the textile manufacturing company for our clothing production needs. Their end-to-end experience is unmatched, and their full-service manufacturing factory ensures a seamless production process. I highly recommend their services.",
+      'My wedding suit was made with great patience over three fittings. The fit is perfect, and every detail feels considered.',
     name: 'Amita Patel',
-    position: 'Fashion Designer',
+    position: 'Wedding client',
   },
   {
     id: 2,
     quote:
-      "As a boutique clothing brand owner, I've had the privilege of working with the textile manufacturing company. Their expertise in providing an end-to-end clothing production experience is impressive. Their full-service manufacturing factory has helped me bring my designs to life efficiently. I highly endorse their services.",
+      'I arrived with a simple sketch and received a jacket I will wear for years. They listened carefully at every step.',
     name: 'Rajesh Sharma',
-    position: 'Fashion Brand Owner',
+    position: 'Bespoke jacket client',
   },
   {
     id: 3,
     quote:
-      'Being a fashion startup, finding a reliable manufacturing partner was crucial. The textile manufacturing company exceeded my expectations with their end-to-end clothing production experience. From concept to delivery, their full-service manufacturing factory provided exceptional support. I wholeheartedly recommend their services.',
+      'They guided me to a silk that is light, graceful and right for the season. Choosing the fabric was a pleasure in itself.',
     name: 'Neha Gupta',
-    position: 'Fashion Entrepreneur',
+    position: 'Custom fabric client',
   },
   {
     id: 4,
     quote:
-      "I've collaborated with the textile manufacturing company for several seasons, and their commitment to delivering a seamless end-to-end clothing production experience is commendable. Their full-service manufacturing factory ensures top-notch quality and timely production. I highly vouch for their services.",
+      'The hand embroidery on my sherwani is beautiful. You can see the time and care in every inch of it.',
     name: 'Vikram Singh',
-    position: 'Fashion Retailer',
+    position: 'Embroidery client',
   },
 ]
 

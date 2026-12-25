@@ -13,7 +13,7 @@ export default function CTA() {
                 Ready to elevate your fashion vision?
               </h2>
               <h3 className='text-lg text-muted-foreground font-sans font-light leading-relaxed'>
-                Experience the art of bespoke fashion design. Schedule a consultation with our team to explore our full-service clothing manufacturing capabilities and bring your unique vision to life.
+                Experience the art of bespoke fashion design. Schedule a consultation with our team to talk through your ideas and bring your unique vision to life.
               </h3>
             </div>
 

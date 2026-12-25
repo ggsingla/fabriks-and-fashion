@@ -11,7 +11,7 @@ const PrivacyPolicy = () => {
         <div className='space-y-2 mb-6'>
           <h2 className='font-bold text-xl'>Introduction</h2>
           <p className='text-stone-500 text-base'>
-            At fabriksandfashion.example, we are committed to protecting the privacy
+            At Fabriks & Fashion, we are committed to protecting the privacy
             of our users. This privacy policy explains how we collect, use, and
             protect the personal information of our users. By using our website
             or services, you agree to the collection, use, and disclosure of
@@ -160,7 +160,7 @@ const PrivacyPolicy = () => {
           <p className='text-stone-500 text-base'>
             If you have any questions or concerns about our privacy policy or
             the way we handle your personal information, please contact us at
-            hey@fabriksandfashion.example.
+            hello@fabriksandfashion.example.
           </p>
         </div>
       </div>
