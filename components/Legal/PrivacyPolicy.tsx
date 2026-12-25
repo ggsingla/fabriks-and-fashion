@@ -49,9 +49,9 @@ const PrivacyPolicy = () => {
           </p>
           <ul className='text-stone-500 text-base'>
             <li>
-              Personal data. This includes data such as names, addresses, email
-              addresses, and other contact information that users provide when
-              they register for an account or use our services.
+              Personal data. This includes the first name, last name, email
+              address, mobile number, and message that users provide when they
+              fill in our contact form.
             </li>
             <li>
               Usage data. This includes data about how users interact with our
@@ -104,14 +104,13 @@ const PrivacyPolicy = () => {
           <ul className='text-stone-500 text-base'>
             <li>
               To provide the services you have requested. For example, if you
-              sign up for a trial of our product, we will share your information
-              with our payment processing partners to set up your account and
-              process your payment.
+              send us an enquiry through our contact form, the service that
+              delivers the form to us will handle your information.
             </li>
             <li>
               To improve our services. We may share your information with
               third-party service providers, such as analytics providers, to
-              help us understand how users interact with our product and make
+              help us understand how users interact with our website and make
               improvements.
             </li>
             <li>

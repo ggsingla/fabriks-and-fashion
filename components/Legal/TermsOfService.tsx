@@ -11,95 +11,93 @@ const TermsOfService = () => {
         <div className='space-y-2 mb-6'>
           <h2 className='font-bold text-xl'>Introduction</h2>
           <p className='text-stone-500 text-base'>
-            By using our Fabriks & Fashion services, you
-            agree to receive communications from us, including but not limited
-            to emails, notifications, and other messages. You can opt out of
-            receiving certain communications by updating your preferences in
-            your account settings.
+            These terms set out how Fabriks & Fashion works with its clients.
+            They apply when you use our website, book a consultation or
+            commission a piece from us. Please read them before you place an
+            order.
           </p>
         </div>
 
         <div className='space-y-2 mb-6'>
-          <h2 className='font-bold text-xl'>Communications:</h2>
+          <h2 className='font-bold text-xl'>Consultations:</h2>
           <ul className='text-stone-500 text-base'>
             <li>
-              By using our Fabriks & Fashion services, you
-              agree to receive communications from us, including but not limited
-              to emails, notifications, and other messages. You can opt out of
-              receiving certain communications by updating your preferences in
-              your account settings.
+              Every commission begins with a consultation. We talk through the
+              occasion, the fabric, the cut and your budget. A consultation does
+              not commit you to an order. If you need to change or cancel your
+              appointment, please tell us as early as you can.
             </li>
           </ul>
         </div>
 
         <div className='space-y-2 mb-6'>
-          <h2 className='font-bold text-xl'>Purchases:</h2>
+          <h2 className='font-bold text-xl'>Measurements and Fittings:</h2>
           <p className='text-stone-500 text-base'>
-            All purchases of our Fabriks & Fashion services are subject to our refund policy. Please see the{' '}
-            <strong>Refunds</strong> section below for more information.
+            Each piece is cut to your own measurements and refined at your
+            fittings. Please attend the fittings we arrange together, and tell
+            us if your measurements change while the work is under way. A missed
+            fitting may delay your piece.
           </p>
         </div>
 
         <div className='space-y-2 mb-6'>
-          <h2 className='font-bold text-xl'>Features:</h2>
+          <h2 className='font-bold text-xl'>Orders and Deposits:</h2>
           <p className='text-stone-500 text-base'>
-            Our Fabriks & Fashion services are constantly
-            evolving and improving. We reserve the right to add, remove, or
-            modify features at any time without notice.
+            The design, fabric, price, deposit and payment dates are agreed in
+            writing before work begins. We start once you have approved these
+            details and paid the deposit. If you ask for changes later, we will
+            confirm any effect on the price or the date before we go ahead.
           </p>
         </div>
 
         <div className='space-y-2 mb-6'>
-          <h2 className='font-bold text-xl'>Free Usage:</h2>
+          <h2 className='font-bold text-xl'>Alterations:</h2>
           <p className='text-stone-500 text-base'>
-            We offer a free trial period for our Fabriks & Fashion services. The length of the free trial and the
-            features included will be specified at the time of sign-up. After
-            the free trial, you will be required to purchase a subscription in
-            order to continue using our services.
+            If a finished piece does not match the agreed design or
+            measurements, please let us know soon after you receive it and we
+            will put it right. Changes of style, or changes needed because your
+            measurements are different, are quoted separately.
           </p>
         </div>
 
         <div className='space-y-2 mb-6'>
-          <h2 className='font-bold text-xl'>Refunds:</h2>
+          <h2 className='font-bold text-xl'>Delivery:</h2>
           <p className='text-stone-500 text-base'>
-            We offer a no-questions-asked refund policy for all purchases within
-            7 days of the original purchase date. However, if you have used our
-            Fabriks & Fashion services for more than 20%
-            of the capacity, we will not issue a refund. To request a refund,
-            please contact us at hello@fabriksandfashion.example.
+            We agree an expected completion date with you in writing before work
+            begins. Work by hand can take longer than planned, and we will tell
+            you promptly if the date moves. You may collect your piece or have
+            it delivered. Any delivery cost is agreed in advance.
           </p>
         </div>
 
         <div className='space-y-2 mb-6'>
-          <h2 className='font-bold text-xl'>
-            Prohibited Use for Illegal Means:
-          </h2>
+          <h2 className='font-bold text-xl'>Cancellations and Refunds:</h2>
           <p className='text-stone-500 text-base'>
-            Our Fabriks & Fashion services may only be
-            used for lawful purposes. You agree not to use our services for any illegal or unauthorized purpose,
-            including but not limited to committing fraud or engaging in illegal
-            activities.
+            You may cancel an order at any time by writing to us at
+            hello@fabriksandfashion.example. Because each piece is made for one
+            person, we may keep the cost of fabric already bought or cut and of
+            work already done. We will refund anything you have paid beyond
+            that. Once a piece is finished, we cannot refund it for a change of
+            mind. Nothing here affects your rights under the law if a piece is
+            faulty.
           </p>
         </div>
 
         <div className='space-y-2 mb-6'>
-          <h2 className='font-bold text-xl'>Copyright Policy:</h2>
+          <h2 className='font-bold text-xl'>Designs and Copyright:</h2>
           <p className='text-stone-500 text-base'>
-            You retain the rights to any content that you generate using our
-            Fabriks & Fashion services. You may use,
-            reproduce, distribute, or otherwise exploit the content generated by
-            our services for any lawful purpose, subject
-            to our terms and conditions. Any unauthorized use of our services or its content may violate copyright laws,
-            trademark laws, and other applicable laws.
+            The finished piece is yours to keep and wear. Our sketches, patterns
+            and original designs, and the words and images on this website,
+            remain the property of Fabriks & Fashion. Please do not copy them or
+            use them commercially without our written permission.
           </p>
         </div>
 
         <div className='space-y-2 mb-6'>
           <h2 className='font-bold text-xl'>Contact Us</h2>
           <p className='text-stone-500 text-base'>
-            If you have any questions or concerns about our policies or the way
-            we handle your personal information, please contact us at
-            hello@fabriksandfashion.example.
+            If you have any questions about these terms or about an order,
+            please contact us at hello@fabriksandfashion.example.
           </p>
         </div>
       </div>
