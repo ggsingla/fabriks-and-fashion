@@ -1,7 +1,7 @@
 ---
 title: 'Finishing & Packaging'
-image: '/services/packaging.jpeg'
-image_alt: 'Luxury garment being carefully packaged in premium materials with attention to detail'
+image: '/services/finishing-packaging.jpeg'
+image_alt: 'Hands folding tissue paper over a navy jacket in an ivory gift box'
 description: 'Our meticulous finishing process ensures each garment is perfectly pressed, steamed, and packaged with the utmost care, ready for its new owner.'
 ---
 
