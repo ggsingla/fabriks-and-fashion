@@ -1,33 +1,33 @@
-'use client'
+import Image from 'next/image'
 import Link from 'next/link'
-import { ArrowRightIcon } from '@phosphor-icons/react'
 
 export default function CTA() {
   return (
-    <>
-      <div className='overflow-hidden'>
-        <div className='container xl:max-w-7xl mx-auto px-4 my-8 py-8 lg:px-8 lg:py-16 lg:my-16 relative bg-muted'>
-          <div className='flex items-center flex-col md:flex-row relative space-y-8 md:space-y-0'>
-            <div className='md:w-7/12 py-5 md:p-5 text-center md:text-left font-serif'>
-              <h2 className='text-3xl md:text-4xl font-medium mb-4  leading-tight'>
-                Ready to elevate your fashion vision?
-              </h2>
-              <h3 className='text-lg text-muted-foreground font-sans font-light leading-relaxed'>
-                Experience the art of bespoke fashion design. Schedule a consultation with our team to talk through your ideas and bring your unique vision to life.
-              </h3>
-            </div>
-
-            <div className='grow md:p-5 md:text-center'>
-              <Link
-                href='/contact'
-                className='group inline-flex items-center text-lg lg:text-2xl font-serif mt-5 font-medium  underline decoration-1 underline-offset-8 hover:decoration-2 hover:text-accent hover:underline decoration-accent/50 transition-all duration-300'>
-                Begin Your Journey
-                <ArrowRightIcon className='ml-2 transition-transform duration-300 group-hover:translate-x-1' size={20} />
-              </Link>
-            </div>
-          </div>
-        </div>
+    <section aria-labelledby='cta-heading' className='bg-muted lg:grid lg:min-h-[32.5rem] lg:grid-cols-2'>
+      <div className='relative aspect-4/3 lg:order-2 lg:aspect-auto'>
+        <Image
+          src='/product/gallery-01.webp'
+          alt='Hands sewing gold beads and pearls onto black silk'
+          fill
+          sizes='(min-width: 64rem) 50vw, 100vw'
+          className='object-cover'
+        />
       </div>
-    </>
+      <div className='px-5 pb-16 pt-14 lg:self-center lg:px-10 lg:py-20'>
+        <h2
+          id='cta-heading'
+          className='text-balance font-serif text-3xl font-medium leading-[1.2] tracking-tight text-foreground lg:text-[clamp(2.25rem,3.4vw,3.5rem)]'>
+          Tell us what you have in mind
+        </h2>
+        <p className='mt-4 max-w-[32em] text-pretty font-sans font-light text-muted-foreground lg:mt-5 lg:text-lg'>
+          Bring an idea, a photo or just an occasion. We will talk through the design, the fabric and the fit.
+        </p>
+        <Link
+          href='/contact'
+          className='mt-7 inline-block border border-foreground/55 px-6 py-3 font-serif text-[1.0625rem] text-foreground transition-colors duration-300 hover:border-foreground hover:bg-foreground hover:text-background focus-visible:bg-foreground focus-visible:text-background lg:mt-9'>
+          Book a consultation
+        </Link>
+      </div>
+    </section>
   )
 }
