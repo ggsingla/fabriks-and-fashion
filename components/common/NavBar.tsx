@@ -47,7 +47,7 @@ const NavBar = ({ overHero = false }: { overHero?: boolean }) => {
           {overHero && (
             <span
               className={`absolute left-0.5 top-full mt-1.5 text-[0.6875rem] font-normal tracking-wide transition-opacity duration-300 ${solid ? 'opacity-0' : ''}`}>
-              Established 2018
+              Since 2018
             </span>
           )}
         </Link>
