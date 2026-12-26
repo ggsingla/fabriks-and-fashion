@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import Link from 'next/link'
 
 const pages = [
@@ -8,17 +9,18 @@ const pages = [
 ]
 
 const linkClass =
-  'inline-block py-1.5 decoration-accent decoration-1 underline-offset-[6px] hover:text-background hover:underline focus-visible:text-background focus-visible:underline'
+  'inline-block py-2.5 lg:py-1.5 decoration-accent decoration-1 underline-offset-[6px] hover:text-background hover:underline focus-visible:text-background focus-visible:underline'
 
 export default function Footer() {
   return (
-    <footer id='page-footer' className='bg-foreground px-5 pb-8 pt-16 text-center text-background lg:px-10 lg:pb-10 lg:pt-24'>
-      <p className='font-serif text-[2.125rem] font-medium leading-[1.2] tracking-tight lg:text-5xl'>Fabriks & Fashion</p>
-      <p className='mt-3 text-balance font-sans font-light text-background/80'>Made-to-measure clothing since 2018.</p>
+    <footer id='page-footer' className='bg-foreground px-5 pb-3 pt-10 text-center text-background lg:px-10 lg:pb-10 lg:pt-20'>
+      <p className='font-serif text-[1.75rem] font-medium leading-[1.2] tracking-tight lg:text-5xl'>Fabriks & Fashion</p>
+      <p className='mt-1 font-sans text-[0.9375rem] font-light text-background/80 lg:mt-3 lg:text-base'>Made-to-measure clothing since 2018.</p>
+      <Image src='/ornament.svg' alt='' width={500} height={68} className='mx-auto mt-4 h-auto w-56 lg:mt-7 lg:w-80' />
 
       <nav
         aria-label='Footer'
-        className='mt-8 grid grid-cols-[auto_auto] justify-center gap-x-10 gap-y-1 font-serif text-lg sm:flex lg:mt-10 lg:gap-x-11'>
+        className='mx-auto mt-2 flex max-w-xs justify-between font-serif text-sm min-[23rem]:text-[0.9375rem] lg:mt-6 lg:max-w-none lg:justify-center lg:gap-11 lg:text-lg'>
         {pages.map(({ name, href }) => (
           <Link key={href} href={href} className={linkClass}>
             {name}
@@ -26,9 +28,12 @@ export default function Footer() {
         ))}
       </nav>
 
-      <div className='mt-12 flex flex-col items-center gap-1 font-sans text-sm font-light text-background/70 lg:mt-20 lg:flex-row lg:justify-between'>
-        <p>© {new Date().getFullYear()} Fabriks & Fashion</p>
-        <div className='flex gap-6'>
+      <div className='flex items-center justify-center gap-5 font-sans text-[0.8125rem] font-light text-background/70 lg:mt-16 lg:justify-between lg:text-sm'>
+        <p>
+          © {new Date().getFullYear()}
+          <span className='hidden lg:inline'> Fabriks & Fashion</span>
+        </p>
+        <div className='flex gap-5 lg:gap-6'>
           <Link href='/terms-of-service' className={linkClass}>
             Terms of service
           </Link>
