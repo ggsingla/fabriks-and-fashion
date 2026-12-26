@@ -1,6 +1,6 @@
 import Image from 'next/image'
 
-const captionClass = 'mt-3 font-serif text-lg font-medium leading-snug text-foreground lg:mt-4 lg:text-[1.3125rem]'
+const captionClass = 'mt-2.5 font-sans text-sm font-light text-muted-foreground lg:mt-3'
 
 const smallPieces = [
   { name: 'Ivory wool coat', src: '/product/gallery-05.webp', alt: 'Woman in a long ivory coat on a city street', position: 'object-[48%_50%]' },

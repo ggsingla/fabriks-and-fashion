@@ -51,7 +51,7 @@ export default async function FeaturedServices() {
                   className={`object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03] motion-reduce:transition-none ${position}`}
                 />
               </div>
-              <h3 className='mt-3 font-serif text-lg font-medium leading-snug text-foreground lg:mt-4 lg:text-[1.3125rem]'>
+              <h3 className='mt-3 font-serif text-lg font-medium leading-normal text-foreground underline decoration-accent decoration-1 underline-offset-[6px] transition-colors group-hover:text-accent-hover lg:mt-4 lg:text-[1.3125rem]'>
                 {service.title}
               </h3>
             </Link>
