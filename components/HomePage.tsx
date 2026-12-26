@@ -1,7 +1,7 @@
 import CTA from '@/components/common/CTA'
 import Features from '@/components/Features'
 import Hero from '@/components/Home/Hero'
-import Services from '@/components/Home/Services/AllServices'
+import FeaturedServices from '@/components/Home/Services/FeaturedServices'
 import MasterLayout from '@/components/MasterLayout'
 import AboutUs from '@/components/Home/AboutUs'
 import Gallery from './Gallery'
@@ -11,7 +11,7 @@ const HomePage = () => {
     <MasterLayout overHero>
       <Hero />
       <AboutUs />
-      <Services showAll={false} />
+      <FeaturedServices />
       <Gallery />
       <Features />
       <CTA />

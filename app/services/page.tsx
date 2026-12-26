@@ -8,7 +8,7 @@ export const metadata = {
 export default function ServicesPage() {
   return (
     <MasterLayout>
-      <Services showAll={true} showToggle={false} />
+      <Services />
     </MasterLayout>
   )
 } 
