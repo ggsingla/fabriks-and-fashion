@@ -8,8 +8,7 @@ import Gallery from './Gallery'
 
 const HomePage = () => {
   return (
-    <MasterLayout overHero>
-      <Hero />
+    <MasterLayout hero={<Hero />}>
       <AboutUs />
       <FeaturedServices />
       <Gallery />
