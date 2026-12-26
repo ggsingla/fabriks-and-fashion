@@ -1,48 +1,51 @@
-'use client'
+import Image from 'next/image'
 
-const GALLERY_IMAGES = [
-  { src: '/product/gallery-06.webp', alt: 'Collection' },
-  { src: '/product/gallery-01.webp', alt: 'Collection' },
-  { src: '/product/gallery-05.webp', alt: 'Collection' },
-  { src: '/product/gallery-03.webp', alt: 'Collection' },
-  { src: '/product/gallery-02.webp', alt: 'Collection' },
-  { src: '/product/gallery-04.webp', alt: 'Collection' },
+const captionClass = 'mt-3 font-serif text-lg font-medium leading-snug text-foreground lg:mt-4 lg:text-[1.3125rem]'
+
+const smallPieces = [
+  { name: 'Ivory wool coat', src: '/product/gallery-05.webp', alt: 'Woman in a long ivory coat on a city street', position: 'object-[48%_50%]' },
+  { name: 'Grey satin gown', src: '/product/gallery-04.webp', alt: 'Woman in a grey gown with a pleated skirt under stone arches', position: '' },
 ]
 
 export default function Gallery() {
   return (
-    <section id="gallery" aria-label="Collection gallery">
-      <div className="container xl:max-w-7xl mx-auto px-4 py-20 lg:px-8 lg:py-32">
-        {/* Section header — minimal, confident */}
-        <header className="font-serif mb-14 lg:mb-20 max-w-2xl">
-          <h2 className="text-3xl md:text-4xl font-medium tracking-tight text-foreground">
-            Our Collection
-          </h2>
-          <p className="mt-3 text-base md:text-lg text-muted-foreground font-sans font-light leading-relaxed">
-            Curated pieces from the atelier.
+    <section id='gallery' aria-labelledby='gallery-heading' className='px-5 py-20 lg:px-10 lg:py-28'>
+      <div className='grid grid-cols-2 gap-x-3 gap-y-7 lg:grid-cols-4 lg:grid-rows-[1fr_auto] lg:gap-x-6 lg:gap-y-0'>
+        <div className='col-span-2 mb-2 lg:col-start-3 lg:row-start-1 lg:mb-0 lg:pb-16'>
+          <p className='mb-4 font-sans text-xs font-medium uppercase tracking-[0.2em] text-muted-foreground'>
+            Our collection
           </p>
-        </header>
+          <h2
+            id='gallery-heading'
+            className='text-balance font-serif text-3xl font-medium leading-[1.2] tracking-tight text-foreground lg:text-[clamp(2.25rem,3.4vw,3.5rem)]'>
+            A few pieces we have made
+          </h2>
+          <p className='mt-4 max-w-[30em] text-pretty font-sans font-light text-muted-foreground lg:mt-5 lg:text-lg'>
+            Each one was designed for one person and cut to their measurements.
+          </p>
+        </div>
 
-        <div className="grid grid-cols-3 grid-rows-3 gap-4 sm:gap-5 lg:gap-6">
-          {/* First image: 2 cols × 2 rows */}
-          <div className="col-span-2 row-span-2 relative overflow-hidden min-h-0">
-            <img
-              src={GALLERY_IMAGES[0].src}
-              alt={GALLERY_IMAGES[0].alt}
-              className="w-full h-full object-cover transition-[transform,opacity] duration-500 ease-out hover:opacity-[0.97]"
+        <figure className='col-span-2 flex flex-col lg:col-start-1 lg:row-span-2 lg:row-start-1'>
+          <div className='relative aspect-square overflow-hidden bg-muted lg:aspect-auto lg:flex-1'>
+            <Image
+              src='/product/gallery-06.webp'
+              alt='Woman holding out the wide skirt of a navy evening gown'
+              fill
+              sizes='(min-width: 64rem) 50vw, 100vw'
+              className='object-cover'
             />
           </div>
-          {/* Remaining 5 cells */}
-          {GALLERY_IMAGES.slice(1, 6).map((img, i) => (
-            <div key={i} className="relative overflow-hidden aspect-square min-h-0">
-              <img
-                src={img.src}
-                alt={img.alt}
-                className="w-full h-full object-cover transition-[transform,opacity] duration-500 ease-out hover:opacity-[0.97]"
-              />
+          <figcaption className={captionClass}>Navy evening gown</figcaption>
+        </figure>
+
+        {smallPieces.map(({ name, src, alt, position }) => (
+          <figure key={name} className='lg:row-start-2'>
+            <div className='relative aspect-3/4 overflow-hidden bg-muted'>
+              <Image src={src} alt={alt} fill sizes='(min-width: 64rem) 34vw, 67vw' className={`object-cover ${position}`} />
             </div>
-          ))}
-        </div>
+            <figcaption className={captionClass}>{name}</figcaption>
+          </figure>
+        ))}
       </div>
     </section>
   )
