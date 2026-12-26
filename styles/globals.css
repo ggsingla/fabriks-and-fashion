@@ -39,7 +39,7 @@
 
   --animate-fade: fade 1.4s ease-out both;
   --animate-rise: rise 1.1s cubic-bezier(0.22, 1, 0.36, 1) both;
-  --animate-dip: dip 2.4s ease-in-out 3;
+  --animate-dip: dip 1.8s ease-out infinite;
 
   @keyframes fade {
     from { opacity: 0; }
@@ -48,6 +48,7 @@
     from { opacity: 0; transform: translateY(24px); }
   }
   @keyframes dip {
+    0%, 100% { transform: translateY(-6px); }
     50% { transform: translateY(6px); }
   }
 }

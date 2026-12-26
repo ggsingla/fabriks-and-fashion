@@ -1,6 +1,6 @@
 import { getImageProps } from 'next/image'
 import Link from 'next/link'
-import { ArrowDownIcon } from '@phosphor-icons/react/dist/ssr'
+import { CaretDownIcon } from '@phosphor-icons/react/dist/ssr'
 
 const image = {
   alt: 'Model in a flowing floral dress',
@@ -46,9 +46,8 @@ const Hero = () => {
       <a
         href='#about'
         aria-label='Scroll to About the house'
-        className='absolute bottom-8 right-5 flex size-12 flex-col items-center justify-center gap-2 text-[0.9375rem] motion-safe:animate-fade motion-safe:[animation-delay:1200ms] lg:bottom-5 lg:left-1/2 lg:right-auto lg:h-auto lg:w-auto lg:-translate-x-1/2 lg:px-4 lg:py-2'>
-        <span className='hidden lg:block'>Scroll</span>
-        <ArrowDownIcon size={26} weight='light' className='motion-safe:animate-dip' aria-hidden />
+        className='absolute bottom-8 right-5 flex size-12 items-center justify-center motion-safe:animate-fade motion-safe:[animation-delay:1200ms] lg:bottom-5 lg:left-1/2 lg:right-auto lg:-translate-x-1/2'>
+        <CaretDownIcon size={30} weight='light' className='motion-safe:animate-dip' aria-hidden />
       </a>
     </section>
   )
